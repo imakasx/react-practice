@@ -63,7 +63,7 @@ return (
                     }
                 })}
                 />
-                {errors.email && <p className="text-sm text-red-600">{errors.email.message}</p>}
+                {errors.email && <p className="text-sm text-red-500">{errors.email.message}</p>}
                 <Input
                 label="Password: "
                 type="password"
