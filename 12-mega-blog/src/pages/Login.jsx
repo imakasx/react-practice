@@ -48,7 +48,7 @@ return (
                         Sign Up
                     </Link>
         </p>
-        {error && <p className="text-red-600 mt-8 text-center">{error}</p>}
+        {error && <p className="text-red-600 mt-7 text-center">{error}</p>}
         <form onSubmit={handleSubmit(login)} className='mt-9'>
             <div className='space-y-5'>
                 <Input
