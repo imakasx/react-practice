@@ -39,7 +39,7 @@ function App() {
 
   return !loading ? (
     <div className='min-h-screen flex flex-wrap content-between bg-gray-300'>
-      <div className='w-full block bg-amber-400'>
+      <div className='w-full block bg-amber-500'>
         <Header />
         <main>
           <Outlet />
