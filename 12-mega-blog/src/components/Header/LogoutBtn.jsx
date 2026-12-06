@@ -10,7 +10,7 @@ function LogoutBtn(){
         })
     }
     return(
-        <button className="inline-bock px-5 py-2 duration-200 hover:bg-blue-200 rounded-full"
+        <button className="inline-bock px-5 py-2 duration-100 hover:bg-blue-200 rounded-full"
         onClick={logoutHandler}>
             Logout
         </button>
